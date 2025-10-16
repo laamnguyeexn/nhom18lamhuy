@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nhóm 18</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+    <main id="group-page" class="page active">
+        <header class="sticky top-0 z-50 glass-effect">
+            <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+                <h1 class="text-2xl font-bold gradient-text">NHÓM 18</h1>
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#members" class="hover:text-sky-400 transition-colors">Thành Viên</a>
+                </nav>
+            </div>
+        </header>
+
+        <section class="container mx-auto px-6 py-24 text-center fade-in">
+            <h2 class="text-5xl md:text-7xl font-bold mb-4">Chào mừng đến với <span class="gradient-text">Portfolio Nhóm 18</span></h2>
+        </section>
+
+        <section id="members" class="container mx-auto px-6 py-16">
+            <h3 class="text-4xl font-bold text-center mb-12 slide-up">Thành Viên Nhóm</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <div class="member-card cursor-pointer group slide-up" data-target="portfolio-1">
+                    <div class="relative overflow-hidden rounded-lg glass-effect p-6 transition-all duration-300 group-hover:shadow-2xl group-hover:shadow-sky-500/20 group-hover:-translate-y-2">
+                        <img src="./images/1.png" alt="Ảnh thành viên 1" class="w-full h-64 object-cover rounded-lg mb-4 transition-transform duration-300 group-hover:scale-105">
+                        <h4 class="text-2xl font-bold text-white">Nguyễn Bảo Lâm</h4>                    </div>
+                </div>
+
+                <div class="member-card cursor-pointer group slide-up" style="animation-delay: 0.2s;" data-target="portfolio-2">
+                     <div class="relative overflow-hidden rounded-lg glass-effect p-6 transition-all duration-300 group-hover:shadow-2xl group-hover:shadow-violet-500/20 group-hover:-translate-y-2">
+                        <img src="./images/2.png" alt="Ảnh thành viên 2" class="w-full h-64 object-cover rounded-lg mb-4 transition-transform duration-300 group-hover:scale-105">
+                        <h4 class="text-2xl font-bold text-white">Nguyễn Cảnh Huy</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact-group" class="border-t border-gray-800 mt-16">
+            <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+                <p>&copy; 2025 Nhóm 18.</p>
+            </div>
+        </footer>
+    </main>
+    <section id="portfolio-1" class="page container mx-auto px-6">
+        <button class="back-to-group fixed top-5 left-5 z-50 bg-sky-500 text-white w-10 h-10 rounded-full hover:bg-sky-600 transition-colors flex items-center justify-center">
+            <i class="fas fa-arrow-left"></i>
+        </button>
+        
+        <header class="py-16 text-center">
+             <h1 class="text-5xl font-bold mb-2">Nguyễn Bảo Lâm</h1>
+             <p class="text-xl gradient-text">Sinh viên năm 2 ngành Công Nghệ Thông Tin</p>
+        </header>
+
+        <div class="space-y-24 mb-24">
+            <section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="slide-up">
+                    <h2 class="text-3xl font-bold mb-4">Thông Tin Cá Nhân</h2>
+                    <p class="mb-2"><strong class="font-semibold text-sky-400">Quê quán:</strong> Bình Phước</p>
+                    <p class="text-gray-300 mb-6">Xin chào, mình là Nguyễn Bảo Lâm, sinh viên ngành Công nghệ Thông tin tại Trường Đại học Bình Dương. Mình có niềm đam mê với lập trình và công nghệ, luôn nỗ lực trau dồi kỹ năng để trở thành một lập trình viên chuyên nghiệp. Mục tiêu của mình là tạo ra những sản phẩm mang lại giá trị thực tế và trải nghiệm tốt cho người dùng</p>
+                    <div class="flex space-x-4 mb-8">
+                        <a href="https://github.com/laamnguyeexn" class="text-gray-400 hover:text-sky-400 transition-colors text-2xl"><i class="fab fa-github"></i></a>
+                        <a href="https://www.instagram.com/lamn_gyyen/" class="text-gray-400 hover:text-sky-400 transition-colors text-2xl"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/lamsn4ke" class="text-gray-400 hover:text-sky-400 transition-colors text-2xl"><i class="fab fa-facebook"></i></a>
+                    </div>
+                    <a href="./CV/CV_nguyenbaolam.pdf" download="Cv_nguyenbaolam.pdf" class="inline-block bg-sky-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-sky-600 transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-download mr-2"></i> Tải CV của tôi
+                    </a>
+                </div>
+                 <div class="grid grid-cols-2 gap-4 slide-up" style="animation-delay: 0.2s;">
+                    <img src="./images/lam1.png" class="rounded-lg object-cover w-full h-full transform hover:scale-105 transition-transform duration-300">
+                    <img src="./images/lam2.png" class="rounded-lg object-cover w-full h-full transform hover:scale-105 transition-transform duration-300">
+                </div>
+            </section>
+
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="slide-up">
+                     <h2 class="text-3xl font-bold mb-6">Sở Thích</h2>
+                     <div class="flex flex-wrap gap-4 text-sm">
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fas fa-code mr-2 text-sky-400"></i> Lập trình</span>
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fas fa-music mr-2 text-sky-400"></i> Nghe nhạc</span>
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fas fa-gamepad mr-2 text-sky-400"></i> Chơi game</span>
+                     </div>
+                </div>
+                <div class="slide-up">
+                    <h2 class="text-3xl font-bold mb-6">Chuyên Môn</h2>
+                     <div class="flex flex-wrap gap-4 text-sm">
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-html5 mr-2 text-orange-500"></i> HTML5</span>
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-css3-alt mr-2 text-blue-500"></i> CSS3</span>
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-js-square mr-2 text-yellow-400"></i> JavaScript</span>
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-figma mr-2 text-red-500"></i> Figma</span>
+                     </div>
+                </div>
+            </section>
+
+            <section class="slide-up">
+                <h2 class="text-3xl font-bold text-center mb-12">Dự Án</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="group glass-effect rounded-lg overflow-hidden transition-all duration-300 hover:border-sky-500 border border-transparent">
+                        <img src="./images/duna11.png" alt="Dự án 1" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Trang Web Portfolio Nhóm</h3>
+                            <p class="text-gray-400">Thiết kế và xây dựng website portfolio cá nhân sử dụng HTML, CSS và JavaScript. Ứng dụng Flexbox và Grid Layout để bố cục giao diện chuyên nghiệp, dễ nhìn. Thêm các animation và icon để tăng tính tương tác và thẩm
+mỹ.
+</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+         <footer class="border-t border-gray-800 mt-16">
+            <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+                <p>Liên hệ với tôi qua email: <a class="text-sky-400 hover:underline">24050095@student.bdu.edu.vn</a></p>
+            </div>
+        </footer>
+    </section>
+
+    <section id="portfolio-2" class="page container mx-auto px-6">
+        <button class="back-to-group fixed top-5 left-5 z-50 bg-violet-500 text-white w-10 h-10 rounded-full hover:bg-violet-600 transition-colors flex items-center justify-center">
+            <i class="fas fa-arrow-left"></i>
+        </button>
+        
+        <header class="relative h-[50vh] min-h-[400px] flex items-center justify-center text-center rounded-b-2xl overflow-hidden my-12">
+            <div class="absolute inset-0 bg-gradient-to-t from-gray-900 to-transparent z-10"></div>
+            <div class="relative z-20 slide-up">
+                <h1 class="text-5xl md:text-6xl font-bold mb-2 text-white">Nguyễn Cảnh Huy </h1>
+                <p class="text-xl text-violet-300">Sinh viên năm 2 ngành Công Nghệ Thông Tin</p>
+            </div>
+        </header>
+
+        <div class="space-y-24 mb-24">
+            <section class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
+                <div class="lg:col-span-3 slide-up">
+                    <h2 class="text-3xl font-bold mb-4">Xin chào, tôi Nguyễn Cảnh Huy</h2>
+                    <p class="mb-2"><strong class="font-semibold text-violet-400">Quê quán:</strong> Đắk Nông</p>
+                    <p class="text-gray-300 mb-6">Với niềm đam mê biến những ý tưởng phức tạp thành trải nghiệm người dùng tinh tế và đẹp mắt. Tôi tin rằng một thiết kế tốt không chỉ đẹp mà còn phải giải quyết được vấn đề.</p>
+                    <div class="flex space-x-4 mb-8">
+                        <a href="https://www.facebook.com/canh.huy.7330763" class="text-gray-400 hover:text-sky-400 transition-colors text-2xl"><i class="fab fa-facebook"></i></a>
+                    </div>
+                    <a href="./CV/CV_nguyecanhhuy.pdf" download="CV_Nguyencanhhuy.pdf" class="inline-block bg-violet-500 text-white font-bold py-3 px-6 rounded-lg hover:bg-violet-600 transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-download mr-2"></i> Tải CV của tôi
+                    </a>
+                </div>
+                 <div class="lg:col-span-2 grid grid-cols-2 gap-4 slide-up" style="animation-delay: 0.2s;">
+                    <img src="./images/huy1.png" class="rounded-lg object-cover w-full h-full transform hover:scale-105 transition-transform duration-300">
+                    <img src="./images/huy2.png" class="rounded-lg object-cover w-full h-full transform hover:scale-105 transition-transform duration-300 mt-8">
+                </div>
+            </section>
+
+            <section class="slide-up">
+                <h2 class="text-3xl font-bold text-center mb-12">Kỹ Năng Chuyên Môn</h2>
+                <div class="max-w-4xl mx-auto space-y-6">
+                    <div class="slide-up">
+                     <div class="flex flex-wrap gap-4 text-sm">
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-html5 mr-2 text-orange-500"></i> HTML5</span>
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-css3-alt mr-2 text-blue-500"></i> CSS3</span>
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-js-square mr-2 text-yellow-400"></i> JavaScript</span>
+                        <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-figma mr-2 text-red-500"></i> Figma</span>
+                     </div>
+                </div>
+                </div>
+            </section>            
+            <section class="slide-up">
+                <h2 class="text-3xl font-bold mb-6">Sở Thích</h2>
+                 <div class="flex flex-wrap gap-4 text-sm">
+                    <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fab fa-youtube mr-2 text-violet-400"></i> Hoạt Hình Anime</span>
+                    <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fas fa-gamepad mr-2 text-violet-400"></i> Game</span>
+                    <span class="flex items-center bg-gray-800 rounded-full px-4 py-2"><i class="fas fa-plane mr-2 text-violet-400"></i> Du lịch</span>
+                 </div>
+            </section>
+        </div>
+         <footer class="border-t border-gray-800 mt-16">
+            <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+                <p>Liên hệ với tôi qua email: <a class="text-violet-400 hover:underline">24050098@student.bdu.edu.vn</a></p>
+            </div>
+        </footer>
+    </section>
+    <script src="script.js" defer></script>
+</body>
+</html>
+
